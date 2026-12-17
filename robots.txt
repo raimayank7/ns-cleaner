@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cleaner.niveshsahayak.in/sitemap.xml
